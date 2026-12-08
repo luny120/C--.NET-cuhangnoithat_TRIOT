@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="BaseModule.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Controls.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="FormDonHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormRegister.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UCDashboard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCDoanhThu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCDonHang.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCHangHoa.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCKhachHang.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCKho.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCNhanVien.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCTaiKhoan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
